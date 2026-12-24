@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Remove this line when the site is ready to be found by search engines. -->
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Vamshi Shetty</title>
+    <script>
+      // Runs before first paint so revealed content and the intro never flash.
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-motion')
+      try { if (sessionStorage.getItem('intro-seen')) document.documentElement.classList.add('intro-seen') } catch {}
+    </script>
+  </head>
+  <body class="bg-paper font-text text-ink antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

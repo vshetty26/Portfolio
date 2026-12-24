@@ -1,0 +1,522 @@
+[
+  {
+    "slug": "property-adviser",
+    "exhibit": "Exhibit A",
+    "kicker": "Real estate · thepropertyadviser.co.in",
+    "title": "The Property Adviser",
+    "image": "/images/property-adviser.png",
+    "source": "thepropertyadviser.co.in",
+    "summary": "A real estate platform for a Navi Mumbai agency: a public site for homes, rentals, projects and commercial space, a full CRM behind it, and an AI WhatsApp assistant that answers from live listings and checks its facts before it speaks.",
+    "tags": [
+      "Next.js",
+      "TypeScript",
+      "Express",
+      "MongoDB",
+      "Claude API",
+      "WhatsApp Cloud API"
+    ],
+    "meta": "2026 · Live",
+    "caseFile": {
+      "kicker": "Case File · Exhibit A · thepropertyadviser.co.in",
+      "headline": "The estate agent that checks its facts",
+      "standfirst": "A property website, a sales CRM and an AI WhatsApp assistant, built as one system for a working agency in Navi Mumbai. The site is live. The assistant is tested and waiting for its launch approval.",
+      "date": "2026",
+      "imageAlt": "The Property Adviser home page with property search",
+      "caption": "Fig. 1 — the front door: search by locality, type and budget.",
+      "body": [
+        "A property enquiry goes cold quickly. Someone asks about a flat in Kharghar at eleven at night, and by morning they have asked three other agents. The Property Adviser needed a website that could show its listings, and a system behind it that would not let an enquiry slip.",
+        "The public side covers homes to buy and rent, new projects, commercial space and home loans. Behind it sits the desk where the agency works: listings go from draft to approval to published, and every enquiry arrives in a CRM with its source, campaign and history attached.",
+        "Staff see what their role allows. Employees work their own leads, follow-ups and site visits; admins assign work and approve listings. The API enforces those rules itself, so hiding a button is never the only protection.",
+        {
+          "quote": "Every price must come from a real listing, or the message does not go out."
+        },
+        "The WhatsApp assistant is the most closely guarded part. It reads live listings through tools, notes what a customer is looking for, and answers at any hour. Before a reply is sent, a fact guard checks each price and RERA number against the tool results. If one cannot be verified, the reply is rewritten once, then replaced with a safe message and passed to a person.",
+        "People can take over at any point. A customer can ask for an adviser, or an adviser can step in from the admin inbox, and a lock on each conversation stops the bot and the human from replying at the same time. Reply jobs are stored, so a restart does not lose a customer.",
+        "The backend carried 170 passing tests at the last status report, on 18 December 2026. The website is live. Real WhatsApp sending stays switched off until the agency approves the launch."
+      ],
+      "panelTitle": "How it was built",
+      "facts": [
+        [
+          "Front-end",
+          "Next.js 16 · React 19 · TypeScript · Tailwind CSS"
+        ],
+        [
+          "Back-end",
+          "Node.js · Express · Zod · JWT"
+        ],
+        [
+          "Data",
+          "MongoDB · Mongoose"
+        ],
+        [
+          "AI",
+          "Claude (production) · Gemini (development) · tool calling"
+        ],
+        [
+          "Safety",
+          "Fact guard · human handover · live-send approval"
+        ],
+        [
+          "CRM",
+          "Leads · follow-ups · site visits · roles"
+        ],
+        [
+          "Tests",
+          "170 passing, 18 Dec 2026"
+        ],
+        [
+          "Status",
+          "Site live · WhatsApp assistant pre-launch"
+        ]
+      ],
+      "related": [
+        "shree-ji-jewellers",
+        "raftaar"
+      ],
+      "cta": {
+        "href": "https://www.thepropertyadviser.co.in/",
+        "label": "Inspect the evidence — visit the site →"
+      }
+    }
+  },
+  {
+    "slug": "raftaar",
+    "exhibit": "Exhibit B",
+    "kicker": "Hackathon finalist · Agentic AI",
+    "title": "Raftaar AI",
+    "image": "/images/raftaar.png",
+    "source": "dynamic-bus-bunching-prevention.vercel.app",
+    "summary": "An agentic control system that stops Mumbai BEST buses from arriving in clumps. It predicts bunching, holds buses at control stops, and never holds one that is over 85% full.",
+    "tags": [
+      "Node.js",
+      "Socket.IO",
+      "MongoDB",
+      "React",
+      "Leaflet",
+      "MCP"
+    ],
+    "meta": "2026",
+    "caseFile": {
+      "kicker": "Case File · Exhibit B · dynamic-bus-bunching-prevention.vercel.app",
+      "headline": "Why three buses come at once",
+      "standfirst": "You wait twenty minutes, then three arrive together. Raftaar predicts when that is about to happen on a Mumbai BEST corridor, and holds the right bus for the right number of seconds.",
+      "date": "2026",
+      "imageAlt": "Raftaar landing page showing a bus on Route 501",
+      "caption": "Fig. 1 — the corridor, under observation.",
+      "body": [
+        "Bus bunching feeds itself. A late bus finds more people waiting, takes longer to board them and falls further behind, while the bus after it catches up. Raftaar steps in before the gap closes.",
+        "The controller uses model predictive control with a rolling horizon: it looks ahead, picks a short hold for a bus at a control stop, then looks again as conditions change. A demand-aware rule sits on top, so a bus above 85% occupancy is never held.",
+        {
+          "quote": "A full bus is never asked to wait."
+        },
+        "Live updates travel over Socket.IO to a React and Leaflet dashboard. An MCP tool, buses_near_stop, lets AI assistants ask the same system where the buses are, and it was connected to a Custom ChatGPT.",
+        "In the project’s own simulation of 500 runs, average passenger wait fell from 6.8 to 2.1 minutes against a standard holding baseline. These are simulated results, not measurements from the street. The project was selected for its hackathon’s final round."
+      ],
+      "panelTitle": "How it was built",
+      "facts": [
+        [
+          "Control",
+          "Rolling-horizon MPC · demand-aware holding"
+        ],
+        [
+          "Back-end",
+          "Node.js · Express · Socket.IO · JWT"
+        ],
+        [
+          "Data",
+          "MongoDB"
+        ],
+        [
+          "Dashboard",
+          "React · Leaflet"
+        ],
+        [
+          "AI access",
+          "MCP tool · Custom ChatGPT"
+        ],
+        [
+          "Evidence",
+          "500 simulated runs"
+        ],
+        [
+          "Result",
+          "Hackathon final round"
+        ]
+      ],
+      "related": [
+        "property-adviser",
+        "telegram-newsletter"
+      ],
+      "cta": {
+        "href": "https://dynamic-bus-bunching-prevention.vercel.app/",
+        "label": "Inspect the evidence — visit the site →"
+      }
+    }
+  },
+  {
+    "slug": "walrus-securitas",
+    "exhibit": "Exhibit C",
+    "kicker": "Security · walrussecuritas.com",
+    "title": "Walrus Securitas",
+    "image": "/images/walrus-securitas.png",
+    "source": "walrussecuritas.com",
+    "summary": "AI-driven vulnerability scanning and adversarial threat modelling for fintechs and small businesses. It looks for what an attacker would find, so the team can fix it first.",
+    "tags": [
+      "Python",
+      "PostgreSQL",
+      "pgvector",
+      "Redis",
+      "REST API",
+      "MCP"
+    ],
+    "meta": "2026",
+    "caseFile": {
+      "kicker": "Case File · Exhibit C · walrussecuritas.com",
+      "headline": "Security that thinks like an attacker",
+      "standfirst": "Fintechs and small businesses face the same attackers as large banks, without the same security team. Walrus Securitas looks for the way in before someone else does.",
+      "date": "2026",
+      "imageAlt": "Walrus Securitas home page with a sample scan",
+      "caption": "Fig. 1 — a sample scan, with demonstration data.",
+      "body": [
+        "A security review usually arrives with a deadline: a bank partner, an auditor or a large customer wants answers. Walrus Securitas helps a team find and fix its weak points before that meeting.",
+        "The platform pairs AI-driven vulnerability scanning with adversarial threat modelling. It lists what is exposed, then asks how an attacker would combine those findings into a way in.",
+        {
+          "quote": "Find what attackers would find. Fix it first."
+        },
+        "Behind it is a security knowledge base built to draw on public sources including NVD, CISA’s known-exploited list, EPSS scores, GitHub advisories and Exploit-DB. PostgreSQL with pgvector supports both exact lookups and search by meaning, and an MCP-compatible interface makes it available to AI tools.",
+        "The public site is live and is recruiting design partners, with India as its first market."
+      ],
+      "panelTitle": "How it was built",
+      "facts": [
+        [
+          "Product",
+          "Vulnerability scanning · threat modelling"
+        ],
+        [
+          "For",
+          "Fintechs and SMBs"
+        ],
+        [
+          "Data",
+          "PostgreSQL · pgvector · Redis"
+        ],
+        [
+          "Sources",
+          "NVD · CISA KEV · EPSS · GitHub · Exploit-DB"
+        ],
+        [
+          "Interface",
+          "REST API · MCP-compatible tools"
+        ],
+        [
+          "Status",
+          "Site live · design-partner programme"
+        ]
+      ],
+      "related": [
+        "property-adviser",
+        "devops-arena"
+      ],
+      "cta": {
+        "href": "https://walrussecuritas.com/",
+        "label": "Inspect the evidence — visit the site →"
+      }
+    }
+  },
+  {
+    "slug": "shree-ji-jewellers",
+    "exhibit": "Exhibit D",
+    "kicker": "Jewellery · shreejijewellerss.in",
+    "title": "Shree Ji Jewellers",
+    "image": "/images/shree-ji-jewellers.png",
+    "source": "shreejijewellerss.in",
+    "summary": "A website for a gold and bridal jewellery house in Ghansoli, Navi Mumbai. Visitors browse the collections, and every enquiry or appointment opens in WhatsApp with the details already written.",
+    "tags": [
+      "React",
+      "TanStack Start",
+      "Tailwind CSS",
+      "WhatsApp",
+      "Vercel"
+    ],
+    "meta": "2026 · Live",
+    "caseFile": {
+      "kicker": "Case File · Exhibit D · shreejijewellerss.in",
+      "headline": "The showroom that opens in WhatsApp",
+      "standfirst": "Shree Ji Jewellers sells gold, bridal and bespoke pieces from a shop in Ghansoli. The website shows the work, then hands the conversation to the people behind the counter.",
+      "date": "2026",
+      "imageAlt": "Shree Ji Jewellers home page with a gold and ruby necklace on red velvet",
+      "caption": "Fig. 1 — the shop window, after dark.",
+      "body": [
+        "Few people buy a bridal set from a web page. They look, they ask, and then they visit. The site is built around that order, so it has no checkout. Prices are on request, and each piece leads to a conversation.",
+        "The collection covers necklaces, bridal sets, mangalsutras, bangles, bracelets, chains, earrings and rings. Visitors can filter by category or search by name, and each piece has a page of its own.",
+        {
+          "quote": "Every piece leads to a conversation."
+        },
+        "The Enquire button opens WhatsApp with a message that already names the piece. The appointment form works the same way: it gathers the visitor’s name, preferred date, time and collection, then writes the request for them to send.",
+        "Other pages cover high jewellery, bespoke commissions, craftsmanship and the shop’s stories. Directions, opening hours and a call button are there for anyone ready to visit.",
+        "Pages are rendered on the server, so the content arrives with the first response. The site is live on Vercel."
+      ],
+      "panelTitle": "How it was built",
+      "facts": [
+        [
+          "Front-end",
+          "React 19 · TanStack Start · Tailwind CSS 4"
+        ],
+        [
+          "Rendering",
+          "Server-side"
+        ],
+        [
+          "Catalogue",
+          "Category filter · name search · product pages"
+        ],
+        [
+          "Enquiries",
+          "WhatsApp, with pre-filled messages"
+        ],
+        [
+          "Appointments",
+          "Form that writes the WhatsApp request"
+        ],
+        [
+          "Hosting",
+          "Vercel"
+        ],
+        [
+          "Status",
+          "Live"
+        ]
+      ],
+      "related": [
+        "property-adviser",
+        "walrus-securitas"
+      ],
+      "cta": {
+        "href": "https://www.shreejijewellerss.in/",
+        "label": "Inspect the evidence — visit the site →"
+      }
+    }
+  },
+  {
+    "slug": "telegram-newsletter",
+    "exhibit": "Exhibit E",
+    "kicker": "AI automation · Open source",
+    "title": "Telegram Newsletter",
+    "image": "/images/telegram-newsletter.png",
+    "source": "github.com/vshetty26/telegram-newsletter",
+    "summary": "A daily news briefing that writes and sends itself. It gathers fresh tech, business and India stories, has Gemini turn them into a friendly digest, and delivers it on Telegram.",
+    "tags": [
+      "Python",
+      "MCP",
+      "FastMCP",
+      "Gemini",
+      "Telegram Bot API",
+      "GitHub Actions"
+    ],
+    "meta": "2026 · Runs daily",
+    "caseFile": {
+      "kicker": "Case File · Exhibit E · github.com/vshetty26/telegram-newsletter",
+      "headline": "The newspaper with no newsroom",
+      "standfirst": "Every day, a Python agent collects the news, asks Gemini to write it up and sends the result to Telegram. Nobody has to press a button.",
+      "date": "2026",
+      "imageAlt": "Output of the news tool listing five recent technology headlines",
+      "caption": "Fig. 1 — the news tool at work, 24 December 2026.",
+      "body": [
+        "Keeping up with the news means opening several sites and skipping most of what is there. This project does the rounds instead and sends one short briefing.",
+        "It starts with a news server that reads RSS feeds from sources including TechCrunch, Hacker News, CNBC, The Hindu and NDTV. The feeds are fetched in parallel. Repeated stories and anything older than 24 hours are dropped, and the newest come first.",
+        {
+          "quote": "If one source is down, the paper still goes out."
+        },
+        "Up to three stories each from tech, business and India go to Gemini, which writes a two-line summary of each in a warm tone with a little Hinglish. Long editions are split to fit Telegram’s message limit.",
+        "The news server is also an MCP server, so AI assistants that support MCP can call the same get_news tool directly.",
+        "GitHub Actions runs the job on a daily schedule, with no server to maintain. Between 31 October and 23 December 2026, 53 of its 54 scheduled runs succeeded."
+      ],
+      "panelTitle": "How it was built",
+      "facts": [
+        [
+          "Language",
+          "Python"
+        ],
+        [
+          "News tool",
+          "FastMCP server · RSS feeds"
+        ],
+        [
+          "Writer",
+          "Google Gemini"
+        ],
+        [
+          "Delivery",
+          "Telegram Bot API"
+        ],
+        [
+          "Schedule",
+          "GitHub Actions, daily"
+        ],
+        [
+          "Record",
+          "53 of 54 scheduled runs succeeded"
+        ],
+        [
+          "Tests",
+          "24"
+        ],
+        [
+          "Source",
+          "Public on GitHub"
+        ]
+      ],
+      "related": [
+        "quarterfolio",
+        "raftaar"
+      ],
+      "cta": {
+        "href": "https://github.com/vshetty26/telegram-newsletter",
+        "label": "Inspect the evidence — read the code →"
+      }
+    }
+  },
+  {
+    "slug": "quarterfolio",
+    "exhibit": "Exhibit F",
+    "kicker": "Agentic AI · Open source",
+    "title": "Quarterfolio",
+    "image": "/images/quarterfolio.png",
+    "source": "the research desk",
+    "summary": "An earnings-call research agent. It compares company guidance from one quarter to the next and backs every finding with a quote from the original filing.",
+    "tags": [
+      "Python",
+      "LangGraph",
+      "LangChain",
+      "Pydantic AI",
+      "Chroma",
+      "MCP"
+    ],
+    "meta": "2026",
+    "caseFile": {
+      "kicker": "Case File · Exhibit F · the research desk",
+      "headline": "Reading between the quarters",
+      "standfirst": "Companies revise their guidance in careful language. Quarterfolio reads both quarters side by side, says what changed and shows the exact passages.",
+      "date": "2026",
+      "imageAlt": "Quarterfolio comparing Adobe guidance across two quarters",
+      "caption": "Fig. 1 — Adobe, FY25 Q2 against Q3.",
+      "body": [
+        "An analyst comparing two earnings calls has to match the same promise across long documents, then prove the change is real. Quarterfolio does that matching and keeps the receipts.",
+        "A LangGraph pipeline takes in the question, retrieves passages, compares the quarters and writes a structured thesis. When evidence is thin or ambiguous, it goes back and searches again.",
+        {
+          "quote": "No quote, no claim."
+        },
+        "A citation checker compares each quote with its source and requires at least five distinct documents. The agent refuses to give buy or sell advice, and personal details are removed before documents are indexed.",
+        "It was evaluated on ten companies, passing all ten checks, with 43 citations audited against the source PDFs. An MCP server opens the same document library to other AI tools."
+      ],
+      "panelTitle": "How it was built",
+      "facts": [
+        [
+          "Pipeline",
+          "LangGraph, six steps"
+        ],
+        [
+          "Retrieval",
+          "LangChain · Chroma · hybrid search"
+        ],
+        [
+          "Output",
+          "Pydantic AI, structured and cited"
+        ],
+        [
+          "Tools",
+          "FastMCP server"
+        ],
+        [
+          "Interface",
+          "Streamlit"
+        ],
+        [
+          "Evaluation",
+          "10 companies · 43 citations audited"
+        ],
+        [
+          "Source",
+          "Public on GitHub"
+        ]
+      ],
+      "related": [
+        "telegram-newsletter",
+        "property-adviser"
+      ],
+      "cta": {
+        "href": "https://github.com/vshetty26/Bloomberg-Earnings-call-research-agent",
+        "label": "Inspect the evidence — read the code →"
+      }
+    }
+  },
+  {
+    "slug": "devops-arena",
+    "exhibit": "Exhibit G",
+    "kicker": "DevOps · Open source",
+    "title": "DevOps Arena",
+    "image": "/images/devops-arena.png",
+    "source": "github.com/vshetty26/devops-training-platform",
+    "summary": "A training ground for broken servers. Learners get a real terminal in the browser, five realistic incidents to fix, and automatic checks on the result.",
+    "tags": [
+      "React",
+      "FastAPI",
+      "Docker",
+      "xterm.js",
+      "JWT"
+    ],
+    "meta": "2026",
+    "caseFile": {
+      "kicker": "Case File · Exhibit G · github.com/vshetty26/devops-training-platform",
+      "headline": "Five servers, broken on purpose",
+      "standfirst": "Reading about an outage is not the same as fixing one. DevOps Arena gives learners a broken system, a terminal and a scoreboard.",
+      "date": "2026",
+      "imageAlt": "DevOps Arena sign-in screen",
+      "caption": "Fig. 1 — the entrance to the arena.",
+      "body": [
+        "Most people meet their first production incident in production. DevOps Arena moves that moment somewhere safer.",
+        "There are five challenges: a full disk, a Docker container stuck in a restart loop, an Nginx 502, a crash-looping Kubernetes workload and a broken GitHub Actions file. Each has its own Docker image.",
+        {
+          "quote": "Break it here first."
+        },
+        "Learners work in a browser terminal built with xterm.js and connected to Docker. Automated checks decide whether the fix worked, and a leaderboard keeps score.",
+        "The front-end is React and the back-end is FastAPI, with JWT sign-in. The code and all five challenges are public."
+      ],
+      "panelTitle": "How it was built",
+      "facts": [
+        [
+          "Front-end",
+          "React · Vite · Tailwind CSS · xterm.js"
+        ],
+        [
+          "Back-end",
+          "FastAPI · SQLAlchemy · SQLite"
+        ],
+        [
+          "Sandboxes",
+          "Docker, one image per challenge"
+        ],
+        [
+          "Challenges",
+          "Five"
+        ],
+        [
+          "Auth",
+          "JWT"
+        ],
+        [
+          "Source",
+          "Public on GitHub"
+        ]
+      ],
+      "related": [
+        "walrus-securitas",
+        "raftaar"
+      ],
+      "cta": {
+        "href": "https://github.com/vshetty26/devops-training-platform",
+        "label": "Inspect the evidence — read the code →"
+      }
+    }
+  }
+]
